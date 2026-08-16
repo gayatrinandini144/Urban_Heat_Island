@@ -1,0 +1,5 @@
+Category,Pixels,Area (sq.km),Built-up %,Mean LST (°C)
+Low (<28°C),0,0.0,0.0,0.0
+Moderate (28-35°C),0,0.0,0.0,0.0
+High (35-40°C),0,0.0,0.0,0.0
+Extreme (>40°C),2615988,2354.3892,67.61,70.59
